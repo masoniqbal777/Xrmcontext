@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <metadata xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">    
+    <id>@project@</id>
+    <version>@build.number@</version>
+    <authors>@authors@</authors>
+    <owners>@authors@</owners>
+    <summary>@summary@</summary>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>@description@</description>
+    <iconUrl>https://raw.githubusercontent.com/delegateas/delegateas.github.io/master/img/delegate_xrmcontext_logo_small.png</iconUrl>
+    <projectUrl>http://delegateas.github.io/</projectUrl>
+    <releaseNotes>@releaseNotes@</releaseNotes>
+    <copyright>@copyright@</copyright>    
+    <tags>@tags@</tags>
+    @dependencies@
+    @references@
+  </metadata>
+  <files>
+    <file src="..\files\Run.ps1" target="content\XrmContext" />
+    <file src="..\files\Run.fsx" target="content\XrmContext" />
+    <file src="..\files\XrmContext.exe.config" target="content\XrmContext" />
+    <file src="..\src\XrmContext\bin\Release\*.dll" target="content\XrmContext" />
+    <file src="..\src\XrmContext\bin\Release\*.exe" target="content\XrmContext" />
+    <file src="..\src\XrmContext\bin\Release\XrmContext.xml" target="content\XrmContext" />
+  </files>
+</package>
